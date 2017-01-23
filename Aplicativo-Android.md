@@ -7,7 +7,7 @@ O Aplicativo Android é um componente importante do projeto,criado para fornecer
 ## versão 1.0 beta:
 Versão inicial e de testes do aplicativo, dispõe um mapa do Google com a localização dos circulares e informações de conexão com o broker. além de uma barra superior com o título do aplicativo.
 
-### interface gráfica da tela incial
+### Interface gráfica da tela incial
 
 ![](https://github.com/lasseufpa/circular/blob/master/AndroidApp/device-2017-01-22-142129.png?raw=true)
 
@@ -15,9 +15,23 @@ Versão inicial e de testes do aplicativo, dispõe um mapa do Google com a local
 
 ## MapActivity
 
-Atividade principal que representa a tela inicial da aplicação
+Atividade principal que representa a tela inicial da aplicação, a classe contém um MapFragment e ituliza a API do Google Maps para exibição de mapas.
 
 ## MqttConnect
 
-Classe responsável por manter conexão com o broker e receber mensagens de atualização da localização de circulares
+Classe responsável por manter conexão com o broker MQTT e receber mensagens de atualização da localização dos circulares conectados
+
+## Circular
+
+Classe que representa um circular no mapa e armazena todas as informações sobre o onibus como rota, lotação, nome, velocidade, etc.
+
+## CircularBuilder
+
+Classe auxiliar de MqttConnect que recebe uma mensagem em cadeia de caracteres enviado pelo sistema embarcado de um dos ônibus circulares (Java.Lang.String) com a sua localização e outras informações, e a transforma em um objeto da classe Circular.
+
+## Repositorio
+
+Classe que armazena objetos circulares e contém diversos métodos de adição, atualização e remoção de objetos em um repositório local e volátil
+
+
 
