@@ -1,4 +1,5 @@
- # Circular UFPA (SmartBus)
+ # Localização do Circular UFPA (SmartBus)
+![](https://raw.githubusercontent.com/albertklik/circular/431fff080698cad886565cd0fc45d29c02cd0d63/AndroidApp/app/src/main/res/drawable/iconcirc.png)
 ---
 [Nossas reuniões](https://github.com/lasseufpa/circular/wiki/Reuni%C3%B5es)  | [Aplicativo Android](https://github.com/lasseufpa/circular/wiki/Aplicativo-Android) | [Notícias](https://github.com/lasseufpa/circular/wiki/Not%C3%ADcias)   | [Nossas issues](https://github.com/lasseufpa/circular/issues)  |  [Fórum](https://www.quicktopic.com/52/H/SaqZMyqNWQ66K) 
 
