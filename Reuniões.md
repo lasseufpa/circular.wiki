@@ -1,7 +1,7 @@
 # Saiba o o que aconteceu nas últimas reuniões.
 ---
 
-## Reunião do dia 06/03/2018
+## Reunião do dia 05/03/2018
 **local:** Laboratório LASSE, Espaço inovação.
 **presentes:** Camila Novaes, Felipe bastos, Lucas Borges, Paulo Alberto
 Nesta reunião foram discutidos os resultados da publicação da primeira versão da aplicação na PlayStore e o dispositivo de rastreamento do circular 1 que teve mau-funcionamento foi removido para manutenção. as pautas da reunião também foram:
