@@ -10,3 +10,11 @@ Nesta reunião foram discutidos os resultados da publicação da primeira versã
 - Criação de um novo módulo de localização para o micro-ônibus do circular.
 
 
+## Reunião do dia 05/03/2018
+**Local:** Reunião por Videoconferência.
+**Presentes:** Camila Novaes, Felipe bastos, Lucas Borges, Paulo Alberto
+Nesta reunião definimos metas de pesquisa para o projeto, e metas de desenvolvimento para a próxima versão do aplicativo.
+metas para a próxima versão:
+- Exibir um protótipo da próxima versão do App com as funcionalidades exibidas.
+
+
